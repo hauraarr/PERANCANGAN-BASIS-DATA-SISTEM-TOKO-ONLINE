@@ -5,7 +5,7 @@ Sistem ini dirancang agar mampu mengelola aktivitas pengguna (admin, penjual, pe
 
 ---
 
-## 📘 Deskripsi Proyek
+## Deskripsi Proyek
 Toko Online adalah platform e-commerce yang memungkinkan pengguna untuk melakukan transaksi jual beli produk secara digital.  
 Basis data ini dirancang untuk mendukung proses bisnis utama seperti:
 - Registrasi dan manajemen pengguna (pembeli, penjual, dan admin)
@@ -15,7 +15,7 @@ Basis data ini dirancang untuk mendukung proses bisnis utama seperti:
 
 ---
 
-## ⚙️ Aturan Bisnis Utama
+## Aturan Bisnis Utama
 1. Pengguna terbagi menjadi **Pembeli**, **Penjual**, dan **Admin**.  
 2. Setiap **Penjual** hanya memiliki satu toko.  
 3. Setiap **Pembeli** dapat melakukan banyak transaksi.  
@@ -25,7 +25,7 @@ Basis data ini dirancang untuk mendukung proses bisnis utama seperti:
 
 ---
 
-## 🧩 Entitas Utama
+## Entitas Utama
 - **Pengguna** (supertype) dengan subtype: Pembeli, Penjual, dan Admin  
 - **Toko**  
 - **Produk**  
@@ -37,7 +37,7 @@ Basis data ini dirancang untuk mendukung proses bisnis utama seperti:
 
 ---
 
-## 🧠 Proses Perancangan
+## Proses Perancangan
 1. Identifikasi aturan bisnis dan entitas  
 2. Pembuatan **ERD (Entity Relationship Diagram)**  
 3. Translasi ERD ke **Skema Relasi**  
@@ -45,7 +45,7 @@ Basis data ini dirancang untuk mendukung proses bisnis utama seperti:
 
 ---
 
-## 🗃️ Hasil Akhir
+## Hasil Akhir
 - **ERD**  
 - **Skema Relasi Basis Data**  
 - **Normalisasi Tabel (1NF - 3NF)**  
